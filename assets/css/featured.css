@@ -1,0 +1,150 @@
+/* Featured projects section on the homepage */
+
+#featured {
+	background-color: #2e3842;
+	padding: 5em 0;
+}
+
+#featured .inner {
+	width: 68em;
+	max-width: calc(100% - 3em);
+	margin: 0 auto;
+}
+
+#featured header {
+	text-align: center;
+	margin-bottom: 3em;
+}
+
+#featured header h2 {
+	margin-bottom: 0.6em;
+}
+
+#featured header p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.8);
+}
+
+.featured-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	background-color: #37424d;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 6px;
+	color: #ffffff;
+	transition: border-color 0.2s ease;
+}
+
+.featured-card:hover,
+.featured-card:focus-visible {
+	border-color: #21b2a6;
+	color: #ffffff;
+}
+
+.featured-card img {
+	display: block;
+	width: 100%;
+	height: 16em;
+	object-fit: cover;
+	object-position: center 45%;
+}
+
+.featured-card .content {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	padding: 2em 2.25em;
+}
+
+.featured-card h3 {
+	margin: 0 0 0.7em 0;
+	font-size: 1.15em;
+	line-height: 1.5;
+}
+
+.featured-card p {
+	margin: 0 0 1.1em 0;
+	line-height: 1.7;
+}
+
+.featured-card .tools {
+	color: #7fded5;
+	font-size: 0.85em;
+}
+
+.featured-card .more-link {
+	align-self: flex-start;
+	margin-top: auto;
+	border-bottom: 1px solid #21b2a6;
+	font-weight: 600;
+}
+
+.featured-card.large {
+	flex-direction: row;
+	margin-bottom: 2em;
+}
+
+.featured-card.large img {
+	flex: 0 0 46%;
+	width: 46%;
+	height: 33em;
+	object-position: center 18%;
+}
+
+.featured-card.large .content {
+	justify-content: center;
+}
+
+.featured-card.large h3 {
+	font-size: 1.5em;
+}
+
+.featured-card.large .more-link {
+	margin-top: 0;
+}
+
+.featured-pair {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2em;
+}
+
+#featured .all-projects {
+	margin: 3em 0 0 0;
+	text-align: center;
+}
+
+@media screen and (max-width: 736px) {
+
+	#featured {
+		padding: 3.5em 0;
+	}
+
+	.featured-card.large {
+		flex-direction: column;
+	}
+
+	.featured-card.large img {
+		flex: none;
+		width: 100%;
+		height: 19em;
+	}
+
+	.featured-card.large h3 {
+		font-size: 1.2em;
+	}
+
+	.featured-card img {
+		height: 13em;
+	}
+
+	.featured-card .content {
+		padding: 1.5em;
+	}
+
+	.featured-pair {
+		grid-template-columns: 1fr;
+	}
+
+}

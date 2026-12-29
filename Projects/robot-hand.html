@@ -10,6 +10,17 @@
     <title>A Gesture Controlled Robot Hand - Nikhil Murty</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="How Nikhil Murty built a tendon-driven, 3D printed robot hand that copies hand gestures seen by a webcam, using MediaPipe tracking and Dynamixel motors." />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="Nikhil Murty" />
+	<meta property="og:title" content="A Gesture Controlled Robot Hand - Nikhil Murty" />
+	<meta property="og:description" content="How Nikhil Murty built a tendon-driven, 3D printed robot hand that copies hand gestures seen by a webcam, using MediaPipe tracking and Dynamixel motors." />
+	<meta property="og:url" content="https://nikhilmurty.com/Projects/robot-hand.html" />
+	<meta property="og:image" content="https://nikhilmurty.com/images/previews/robot-hand.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="CAD model of the robot hand with the thumb and little finger extended" />
+	<meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="../assets/css/main.css" />
     <noscript>
         <link rel="stylesheet" href="../assets/css/noscript.css" />
@@ -84,7 +95,7 @@
                     <h4>V1</h4>
 
                     <div style="text-align: center; margin: 2em 0;">
-                        <span class="image"><img src="../images/hand/drawing_4.jpg" alt="IGUS Linkage Diagram"
+                        <span class="image"><img loading="lazy" src="../images/hand/drawing_4.jpg" alt="IGUS Linkage Diagram"
                                 style="max-height: 300px; width: auto; max-width: 100%;" /></span>
                     </div>
 
@@ -97,13 +108,12 @@
 
                     <div class="row gtr-50" style="margin: 2em 0;">
                         <div class="col-6">
-                            <img src="../images/hand/V1_assembly.jpg" alt="V1 Assembly" class="autosize-media" />
+                            <img loading="lazy" src="../images/hand/V1_assembly.jpg" alt="V1 Assembly" class="autosize-media" />
                         </div>
                         <div class="col-6">
-                            <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                            <video data-autoplay preload="none" poster="../images/hand/V1_vid-poster.jpg" width="1080" height="1920" loop muted playsinline
                                 class="autosize-media">
                                 <source src="../images/hand/V1_vid.mp4" type="video/mp4">
-                                <source src="../images/hand/V1_vid.MOV" type="video/quicktime">
                             </video>
                         </div>
                     </div>
@@ -120,7 +130,7 @@
                     <h4>V2</h4>
 
                     <div style="text-align: center; margin: 2em 0;">
-                        <span class="image"><img src="../images/hand/drawing2.jpg" alt="V2 Finger Assembly Drawing"
+                        <span class="image"><img loading="lazy" src="../images/hand/drawing2.jpg" alt="V2 Finger Assembly Drawing"
                                 style="max-height: 350px; width: auto; max-width: 100%;" /></span>
                     </div>
 
@@ -132,7 +142,7 @@
                     </p>
 
                     <div style="text-align: center; margin: 2em 0;">
-                        <span class="image"><img src="../images/hand/V2_fingers.jpg" alt="V2 Finger Assembly CAD model"
+                        <span class="image"><img loading="lazy" src="../images/hand/V2_fingers.jpg" alt="V2 Finger Assembly CAD model"
                                 style="max-height: 350px; width: auto; max-width: 100%;" /></span>
                     </div>
 
@@ -152,7 +162,7 @@
 
 
                     <div style="text-align: center; margin: 2em 0;">
-                        <span class="image"><img src="../images/hand/finger.jpg" alt="V2 Physical Finger Assembly"
+                        <span class="image"><img loading="lazy" src="../images/hand/finger.jpg" alt="V2 Physical Finger Assembly"
                                 style="max-height: 450px; width: auto; max-width: 100%;" /></span>
                     </div>
 
@@ -179,10 +189,10 @@
 
                     <div class="row gtr-50" style="margin: 2em 0;">
                         <div class="col-6">
-                            <img src="../images/hand/V3_open.jpg" alt="V3 Hand Open" class="autosize-media" />
+                            <img loading="lazy" src="../images/hand/V3_open.jpg" alt="V3 Hand Open" class="autosize-media" />
                         </div>
                         <div class="col-6">
-                            <img src="../images/hand/V3_Closed.jpg" alt="V3 Hand Closed" class="autosize-media" />
+                            <img loading="lazy" src="../images/hand/V3_Closed.jpg" alt="V3 Hand Closed" class="autosize-media" />
                         </div>
                     </div>
 
@@ -198,10 +208,10 @@
 
                     <div class="row gtr-50" style="margin: 2em 0;">
                         <div class="col-6">
-                            <img src="../images/hand/V3_Front.jpeg" alt="V3 Hand Front" class="autosize-media" />
+                            <img loading="lazy" src="../images/hand/V3_Front.jpeg" alt="V3 Hand Front" class="autosize-media" />
                         </div>
                         <div class="col-6">
-                            <img src="../images/hand/V3_Back.jpeg" alt="V3 Hand Back" class="autosize-media" />
+                            <img loading="lazy" src="../images/hand/V3_Back.jpeg" alt="V3 Hand Back" class="autosize-media" />
                         </div>
                     </div>
 
@@ -223,7 +233,7 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; height: 300px; margin: 2em 0;">
-                        <img src="../images/hand/myo.jpg" alt="Myo Armband"
+                        <img loading="lazy" src="../images/hand/myo.jpg" alt="Myo Armband"
                             style="transform: rotate(-90deg); height: 400px; max-width: 100%; object-fit: contain;" />
                     </div>
 
@@ -258,10 +268,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 600px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/V2_GestureControl-poster.jpg" width="1080" height="1920" loop muted playsinline
                             style="max-height: 600px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/V2_GestureControl.mp4" type="video/mp4">
-                            <source src="../images/hand/V2_GestureControl.MOV" type="video/quicktime">
                         </video>
                     </div>
 
@@ -278,10 +287,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 500px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/PerFinger-poster.jpg" width="1920" height="1080" loop muted playsinline
                             style="max-height: 500px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/PerFinger.mp4" type="video/mp4">
-                            <source src="../images/hand/PerFinger.mov" type="video/quicktime">
                         </video>
                     </div>
 
@@ -293,10 +301,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 500px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/Tensioning-poster.jpg" width="1920" height="1080" loop muted playsinline
                             style="max-height: 500px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/Tensioning.mp4" type="video/mp4">
-                            <source src="../images/hand/Tensioning.MOV" type="video/quicktime">
                         </video>
                     </div>
 
@@ -310,10 +317,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 500px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/Random-poster.jpg" width="1920" height="1080" loop muted playsinline
                             style="max-height: 500px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/Random.mp4" type="video/mp4">
-                            <source src="../images/hand/Random.MOV" type="video/quicktime">
                         </video>
                     </div>
 
@@ -326,10 +332,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 500px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/Backdrive-poster.jpg" width="1920" height="1080" loop muted playsinline
                             style="max-height: 500px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/Backdrive.mp4" type="video/mp4">
-                            <source src="../images/hand/Backdrive.mov" type="video/quicktime">
                         </video>
                     </div>
 
@@ -342,10 +347,9 @@
 
                     <div
                         style="display: flex; justify-content: center; align-items: center; max-height: 500px; margin: 2em 0;">
-                        <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+                        <video data-autoplay preload="none" poster="../images/hand/Tipping-poster.jpg" width="1920" height="1080" loop muted playsinline
                             style="max-height: 500px; width: auto; max-width: 100%; height: auto; object-fit: contain; display: block;">
                             <source src="../images/hand/Tipping.mp4" type="video/mp4">
-                            <source src="../images/hand/Tipping.mov" type="video/quicktime">
                         </video>
                     </div>
 

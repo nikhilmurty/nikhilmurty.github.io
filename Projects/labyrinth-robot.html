@@ -7,9 +7,20 @@
 <html>
 
 <head>
-	<title></title>
+	<title>Labyrinth Navigating Robot - Nikhil Murty</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="An Arduino robot that navigates a maze by reading colored post-its with a PixyCam and following walls with distance sensors. It had the fastest time in its class." />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="Nikhil Murty" />
+	<meta property="og:title" content="Labyrinth Navigating Robot - Nikhil Murty" />
+	<meta property="og:description" content="An Arduino robot that navigates a maze by reading colored post-its with a PixyCam and following walls with distance sensors. It had the fastest time in its class." />
+	<meta property="og:url" content="https://nikhilmurty.com/Projects/labyrinth-robot.html" />
+	<meta property="og:image" content="https://nikhilmurty.com/images/previews/labyrinth-robot.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="Front and top views of the two-wheeled labyrinth robot" />
+	<meta name="twitter:card" content="summary_large_image" />
 	<link rel="stylesheet" href="../assets/css/main.css" />
 	<noscript>
 		<link rel="stylesheet" href="../assets/css/noscript.css" />
@@ -73,7 +84,7 @@
 					<p>Here's what it looked like:</p>
 					<div class="row">
 						<div class="col-12">
-							<img src="../images/labyrinth/robot.jpg" alt=""
+							<img src="../images/labyrinth/robot.jpg" alt="Front and top views of the two-wheeled robot with its PixyCam, ultrasonic sensor, and exposed wiring"
 								style="object-fit: contain; display: block; width: 90%; margin-bottom: 30px;" />
 						</div>
 					</div>
@@ -87,7 +98,7 @@
 
 					<p> Here is a state diagram for robot: </p>
 
-					<p> <span class="image"><img src="../images/labyrinth/state_machine.jpg" alt="" /></span></p>
+					<p> <span class="image"><img loading="lazy" src="../images/labyrinth/state_machine.jpg" alt="State diagram showing how the robot chooses to turn, adjust, or move based on wall distance and color tags" /></span></p>
 
 					<p> The robot would start by checking the ultrasonic sensor and determining its distance from a
 						wall. If it wasn't close to a wall yet, it would start moving forward.</p>
@@ -111,7 +122,7 @@
 						tests we did with it on a fake maze.</p>
 
 
-					<video autoplay loop muted playsinline
+					<video data-autoplay preload="none" poster="../images/labyrinth/robot_vid_pass-poster.jpg" width="1080" height="1920" loop muted playsinline
 						style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
 						<source src="../images/labyrinth/robot_vid_pass.mp4" type="video/mp4">
 					</video>
