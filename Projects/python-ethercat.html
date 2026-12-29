@@ -7,9 +7,20 @@
 <html>
 
 <head>
-    <title>DIY Ethercat</title>
+    <title>A Beginner's Guide to EtherCAT - Nikhil Murty</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="A beginner's guide to EtherCAT: build your own slave device with an EasyCAT Shield and an STM32 Nucleo board, then control it with a Python master using PySOEM." />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="Nikhil Murty" />
+	<meta property="og:title" content="A Beginner's Guide to EtherCAT - Nikhil Murty" />
+	<meta property="og:description" content="A beginner's guide to EtherCAT: build your own slave device with an EasyCAT Shield and an STM32 Nucleo board, then control it with a Python master using PySOEM." />
+	<meta property="og:url" content="https://nikhilmurty.com/Projects/python-ethercat.html" />
+	<meta property="og:image" content="https://nikhilmurty.com/images/previews/python-ethercat.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="EasyCAT Shield mounted on an STM32 Nucleo board with cables connected" />
+	<meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="../assets/css/main.css" />
     <noscript>
         <link rel="stylesheet" href="../assets/css/noscript.css" />
@@ -53,7 +64,7 @@
                         it is to watch this video from the EtherCAT Wikipedia page:
                     </p>
 
-                    <video id="ethercat-video" autoplay loop muted playsinline
+                    <video id="ethercat-video" data-autoplay preload="none" poster="../images/ethercat/EthercatOperatingPrinciple-poster.jpg" width="1520" height="1080" loop muted playsinline
 						style="display: block; margin: 0 auto 30px auto; max-width: 100%; height: auto;">
 						<source src="../images/ethercat/EthercatOperatingPrinciple.mp4" type="video/mp4">
 					</video>
@@ -102,8 +113,8 @@
 								alt="EasyCAT soldered" /></span></p>
 
                     <p> Then, all you need to do is hook the ethernet cable in to the IN port and connect to the board using your mini-usb cable and you can start programming it!</p>
-                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img src="../images/ethercat/EasyCAT+STM32.jpg"
-								alt="EasyCAT soldered" /></span></p>
+                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img loading="lazy" src="../images/ethercat/EasyCAT+STM32.jpg"
+								alt="EasyCAT Shield mounted on an STM32 Nucleo board with cables connected" /></span></p>
 
                     <h4>2. Configuring your PDOs in the LAN9252</h4>
 
@@ -111,8 +122,8 @@
                         easy for us! It is called the EasyConfigurator, and I added it to the repo as well in the EthercatSlave folder. Go to the Exe folder and start the EasyCAT_Config_GUI program.
                     </p>
 
-                    <p><span class="image fit"><img src="../images/ethercat/EasyConfig.jpg"
-								alt="EasyCAT soldered" /></span></p>
+                    <p><span class="image fit"><img loading="lazy" src="../images/ethercat/EasyConfig.jpg"
+								alt="EasyConfigurator window with slave IDs and input and output PDO entries" /></span></p>
 
                     <p> The GUI looks a little old, but it is great! You can set all the IDs and names, as well as your input and output PDOs. **Reminder:** inputs and outputs are always defined from the perspective
                         of the EtherCAT Master. To use the GUI: </p>
@@ -157,7 +168,7 @@
 
                     <p> You will need to start by installing Npcap or WinPcap to run EtherCAT communication. You will also need to install PySOEM using pip (`pip install pysoem`).</p>
                     <p> The code starts by asking for which EtherCAT adapter you are using on your computer. This will take some testing, but you should be able to find it. </p>
-                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img src="../images/ethercat/adapters.jpg"
+                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img loading="lazy" src="../images/ethercat/adapters.jpg"
 								alt="Adapters" /></span></p>
 
                     <p> Then, the code will output all of the slaves it detected and their names. The master will create a slave object for each slave depending on its name and add it to a list.
@@ -171,8 +182,8 @@
                     <p> Before the PDOs start running, we have to get the slaves into operational states and then we can start the PDO thread. The PDO thread is set to run at 100 Hz and it only handles PDOs.
                         Right now, the code will just output `test_out` and `test_in` until there is a keyboard interrupt (Ctrl + C). Then the master and slaves will kill the threads and shut down. 
                     </p>
-                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img src="../images/ethercat/running.jpg"
-								alt="Adapters" /></span></p>
+                    <p><span class="image fit" style="max-width: 50%; margin: 0 auto 2em auto;"><img loading="lazy" src="../images/ethercat/running.jpg"
+								alt="Terminal output of the EtherCAT master exchanging test values with the slave" /></span></p>
 
                     <p> Now, you are ready to work with and design your own EtherCAT devices! Hopefully this tutorial can act as a good starting point.</p>
 

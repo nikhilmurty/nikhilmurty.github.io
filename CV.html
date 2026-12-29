@@ -7,9 +7,20 @@
 <html>
 
 <head>
-	<title>CV</title>
+	<title>CV - Nikhil Murty</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at DoorDash Labs, Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Nikhil Murty" />
+	<meta property="og:title" content="CV - Nikhil Murty" />
+	<meta property="og:description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at DoorDash Labs, Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
+	<meta property="og:url" content="https://nikhilmurty.com/CV.html" />
+	<meta property="og:image" content="https://nikhilmurty.com/images/previews/nikhil-murty.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="Nikhil Murty smiling outdoors" />
+	<meta name="twitter:card" content="summary_large_image" />
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
@@ -70,12 +81,37 @@
 				<div class="inner">
 					<h3>Experience</h3>
 
-					<h4>Mechatronics Engineer - <a href="https://lazamedical.com/" target="_blank">Laza Medical</a></h4>
-					<p><em>Oct 2024 - Present | Campbell, CA</em></p>
+					<h4>Hardware Integration Engineer - DoorDash Labs</h4>
+					<p><em>Sep 2026 - Present</em></p>
 					<ul>
-						<p> I've been working on the mechatronic design and control of a robotic platform that can
-							control an
-							ultrasound probe used in heart procedures </p>
+						<p> I am working on the <a href="https://about.doordash.com/en-us/dot" target="_blank">Dot robot</a>. </p>
+					</ul>
+
+					<hr />
+
+					<h4>Mechatronics Engineer - <a href="https://lazamedical.com/" target="_blank">Laza Medical</a></h4>
+					<p><em>Oct 2024 - Sep 2026 | Campbell, CA</em></p>
+					<ul>
+						<p> At Laza Medical, I worked on the mechatronic design and control of a robotic platform that
+							can control an ultrasound probe used in heart procedures. I worked a lot on the motor
+							control, where I optimized the cascaded PID control loops and became the go-to person for
+							tuning our BLDC and PMSM motors.
+						</p>
+
+						<p> I also designed a custom multi-turn absolute encoder that let us get sub-millimeter
+							positioning across multiple joints of the robot, and I redesigned the drivetrains in
+							Onshape to fit it. For two of the joints, I made a different low profile absolute encoder
+							that used a cam and an IR reflective sensor. I also integrated and calibrated custom torque
+							sensors that estimate the joint torque by measuring how much the belts deflect under
+							tension.
+						</p>
+
+						<p> On the software side, I wrote the <a href="Projects/python-ethercat.html">EtherCAT</a>
+							communication software in Python and C++, along with a MATLAB GUI that we used to collect
+							data and run hardware-in-the-loop testing. I also designed the mechanical interfaces that
+							align the ultrasound probe and seat the end effector, and I even made the wire harnesses for
+							the motor controllers and the E-stop circuits.
+						</p>
 					</ul>
 
 					<hr />
@@ -85,7 +121,7 @@
 					<p><em>Oct 2023 - Oct 2024 | Palo Alto, CA</em></p>
 					<ul style="overflow: hidden;">
 						<p><span class="image right" style="max-width: 50%;"><img src="images/CV/CellularVehicles.jpg"
-									alt="" /></span> During my time at Cellular Vehicles, I led the mechatronic and
+									alt="White benchtop cell therapy preparation robot with a touchscreen, tubing, and hanging fluid bags" /></span> During my time at Cellular Vehicles, I led the mechatronic and
 							software development of the
 							Odyssey system, a robot that conducts the "last mile" step of preparing cell therapies for
 							patient administration.
@@ -126,8 +162,8 @@
 						</a></h4>
 					<p><em>Mar 2022 - May 2023 | Santa Clara, CA</em></p>
 					<ul style="overflow: hidden;">
-						<p><span class="image right" style="max-width: 50%;"><img src="images/CV/JnJ.jpeg"
-									alt="" /></span> At J&J I was a part of the Robotics and Digital Solutions group. My
+						<p><span class="image right" style="max-width: 50%;"><img loading="lazy" src="images/CV/JnJ.jpeg"
+									alt="Lab bench test setup holding a surgical instrument in a metal frame" /></span> At J&J I was a part of the Robotics and Digital Solutions group. My
 							team was working on
 							digital solutions to help with robotic and manual surgery.
 							The first main project was the digital hub, a computer that could add a sort of HUD over a
@@ -156,8 +192,8 @@
 					</h4>
 					<p><em>Sep 2020 - Mar 2022 | Aberdeen Proving Ground, MD</em></p>
 					<ul style="overflow: hidden;">
-						<p><span class="image right" style="max-width: 50;"><img src="images/CV/ARL.jpg"
-									alt="" /></span> My first job out of school was at the ARL, specifically the
+						<p><span class="image right" style="max-width: 50;"><img loading="lazy" src="images/CV/ARL.jpg"
+									alt="White ABB robot arm on a workbench with its handheld controller in front" /></span> My first job out of school was at the ARL, specifically the
 							Advanced Manufacturing team. My
 							main project was working on 3 dimensional PCBs
 							that could be added onto munitions to get trajectory information. My secondary project,
@@ -176,8 +212,8 @@
 							Computational Sensing and Robotics</a></h4>
 					<p><em>May 2019 - Sep 2020 | Baltimore, MD</em></p>
 					<ul style="overflow: hidden;">
-						<p> <span class="image right" style="max-width: 50%;"><img src="images/skin/integrated.png"
-									alt="" /></span> While I was in the graduate part of my 3+1 program at JHU, I worked
+						<p> <span class="image right" style="max-width: 50%;"><img loading="lazy" src="images/skin/integrated.png"
+									alt="Snake robot segments, one fitted with the pressure sensing skin" /></span> While I was in the graduate part of my 3+1 program at JHU, I worked
 							in the Terradynamics
 							lab, advised by Dr. Chen Li. The lab's goal was to
 							learn how animals move and translate that to robotics. We had many robots that were based on
@@ -204,8 +240,8 @@
 							Organization</a></h4>
 					<p><em>Nov 2017 - Dec 2019 | Baltimore, MD</em></p>
 					<ul style="overflow: hidden;">
-						<p><span class="image right" style="max-width: 30%;"><img src="images/CV/HERO.jpg"
-									alt="" /></span> I joined HERO my
+						<p><span class="image right" style="max-width: 30%;"><img loading="lazy" src="images/CV/HERO.jpg"
+									alt="Nikhil smiling and buckled into a seat in the back of an ambulance" /></span> I joined HERO my
 							sophomore year of college. I trained and got my Nationally Registered EMT license in
 							February 2018 and from then on, ran
 							shifts as an EMT on campus. We would act as the first responders to emergencies on and
@@ -237,8 +273,8 @@
 					<h4>Co-Founder, Engineering Lead - Osteocast</h4>
 					<p><em>Mar 2017 - May 2019 | Baltimore, MD</em></p>
 					<ul style="overflow: hidden;">
-						<p><span class="image right" style="max-width: 40%;"><img src="images/CV/Osteocast.jpg"
-									alt="" /></span> I joined the
+						<p><span class="image right" style="max-width: 40%;"><img loading="lazy" src="images/CV/Osteocast.jpg"
+									alt="MTS mechanical testing machine with material samples on the table in front of it" /></span> I joined the
 							BME Design Teams program where teams would work to help solve needs that doctors at Johns
 							Hopkins Hospital would bring to us. My team
 							chose the project of making a better version of a cast for forearm fractures. We worked on
@@ -341,9 +377,9 @@
 
 					<hr />
 
-					<h4><a href="https://patents.google.com/patent/WO2024201158A1" target="_blank">Method and system for
+					<h4><a href="https://patents.google.com/patent/US12569270B2" target="_blank">Method and system for
 							estimating temperature of an end effector of an ultrasonic instrument</a></h4>
-					<p><em>Patent No. XXXXXXX | 2024 (Pending)</em></p>
+					<p><em>U.S. Patent No. 12,569,270 | Granted 2026</em></p>
 					<p>A surgical system that estimates the temperature of an ultrasonic surgical blade in real-time
 						using resonance frequency measurements and temperature models during both heating and cooling
 						cycles.</p>
