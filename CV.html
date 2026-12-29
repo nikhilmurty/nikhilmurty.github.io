@@ -10,11 +10,11 @@
 	<title>CV - Nikhil Murty</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<meta name="description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
+	<meta name="description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at DoorDash Labs, Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="Nikhil Murty" />
 	<meta property="og:title" content="CV - Nikhil Murty" />
-	<meta property="og:description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
+	<meta property="og:description" content="Nikhil Murty's CV: medical robotics and mechatronics experience at DoorDash Labs, Laza Medical, Cellular Vehicles, Johnson and Johnson, and the Army Research Laboratory, plus skills and patents." />
 	<meta property="og:url" content="https://nikhilmurty.com/CV.html" />
 	<meta property="og:image" content="https://nikhilmurty.com/images/previews/nikhil-murty.jpg" />
 	<meta property="og:image:width" content="1200" />
@@ -81,12 +81,37 @@
 				<div class="inner">
 					<h3>Experience</h3>
 
-					<h4>Mechatronics Engineer - <a href="https://lazamedical.com/" target="_blank">Laza Medical</a></h4>
-					<p><em>Oct 2024 - Present | Campbell, CA</em></p>
+					<h4>Hardware Integration Engineer - DoorDash Labs</h4>
+					<p><em>Sep 2026 - Present</em></p>
 					<ul>
-						<p> I've been working on the mechatronic design and control of a robotic platform that can
-							control an
-							ultrasound probe used in heart procedures </p>
+						<p> I am working on the <a href="https://about.doordash.com/en-us/dot" target="_blank">Dot robot</a>. </p>
+					</ul>
+
+					<hr />
+
+					<h4>Mechatronics Engineer - <a href="https://lazamedical.com/" target="_blank">Laza Medical</a></h4>
+					<p><em>Started Oct 2024 | Campbell, CA</em></p>
+					<ul>
+						<p> At Laza Medical, I worked on the mechatronic design and control of a robotic platform that
+							can control an ultrasound probe used in heart procedures. I worked a lot on the motor
+							control, where I optimized the cascaded PID control loops and became the go-to person for
+							tuning our BLDC and PMSM motors.
+						</p>
+
+						<p> I also designed a custom multi-turn absolute encoder that let us get sub-millimeter
+							positioning across multiple joints of the robot, and I redesigned the drivetrains in
+							Onshape to fit it. For two of the joints, I made a different low profile absolute encoder
+							that used a cam and an IR reflective sensor. I also integrated and calibrated custom torque
+							sensors that estimate the joint torque by measuring how much the belts deflect under
+							tension.
+						</p>
+
+						<p> On the software side, I wrote the <a href="Projects/python-ethercat.html">EtherCAT</a>
+							communication software in Python and C++, along with a MATLAB GUI that we used to collect
+							data and run hardware-in-the-loop testing. I also designed the mechanical interfaces that
+							align the ultrasound probe and seat the end effector, and I even made the wire harnesses for
+							the motor controllers and the E-stop circuits.
+						</p>
 					</ul>
 
 					<hr />
