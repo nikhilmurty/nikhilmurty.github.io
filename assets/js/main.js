@@ -67,4 +67,25 @@
 
 		}
 
+	// Lazy videos: <video data-autoplay preload="none"> downloads and plays only near the viewport.
+		var lazyVideos = document.querySelectorAll('video[data-autoplay]');
+
+		function playVideo(video) {
+			var promise = video.play();
+			if (promise) promise.catch(function() {});
+		}
+
+		if ('IntersectionObserver' in window) {
+			var videoObserver = new IntersectionObserver(function(entries) {
+				entries.forEach(function(entry) {
+					if (entry.isIntersecting) playVideo(entry.target);
+					else entry.target.pause();
+				});
+			}, { rootMargin: '300px 0px' });
+
+			lazyVideos.forEach(function(video) { videoObserver.observe(video); });
+		}
+		else
+			Array.prototype.forEach.call(lazyVideos, playVideo);
+
 })(jQuery);
